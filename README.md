@@ -43,3 +43,7 @@ By making these hidden deltas instantly visible, this tool turns raw tracking da
 Run setup_env.py to install all the relevant libraries.
 Run app_2.py to access the dashboard. AC2_3.py and explain_tab.py are called within app_2.py 
 
+## Run This Analysis with an AI Agent 
+Want to run this without writing code? Add the Soccer Home/Away Player Performance Analysis skill to your AI agent. Then ask it to compare any player's home and away stats.
+https://www.agensi.io/skills/soccer-home-away-player-performance-analysis
+
